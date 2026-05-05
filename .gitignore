@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Environment
+.env
+data/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Qdrant local storage (important)
+storage/
+qdrant_storage/
+
+# Mongo dump
+*.bson
